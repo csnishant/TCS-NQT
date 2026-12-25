@@ -24,8 +24,9 @@ vector<int> solve(vector<int> a)
             for (int x : a)
 
                 if (x == a[i])
+                {
                     count++;
-
+                }
             freq.push_back({a[i], count});
         }
     }
@@ -35,7 +36,6 @@ vector<int> solve(vector<int> a)
     //     {4, 2},
     //     {6, 1}};
 
-    
     // Sort by frequency
     for (int i = 0; i < freq.size(); i++)
     {
